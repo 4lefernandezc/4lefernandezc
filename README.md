@@ -20,15 +20,11 @@ I build maintainable web applications, modular backends, and automated deploymen
 
 ---
 
-### Selected Production & Architectural Case Studies
-*(Client and enterprise repositories are private; architectural highlights below)*
-
-| Project | Domain & Role | Architecture, DevOps & Security Highlights |
-|---|---|---|
-| **10Minds E-Learning Platform** | Full Stack Developer *(Jul–Dec 2026)* | NestJS 12 modular monolith + Angular 22; PostgreSQL 17 (**10 domain schemas**, `btree_gist`, SHA-256 file metadata); Clean Architecture Identity & Auth (**Google OAuth 2.0 state+PKCE**, HttpOnly JWT, atomic tokens); **231 backend + 70 frontend tests** running on **Docker Compose & GitLab CI**. |
-| **Routly SaaS** | Personal R&D *(Microservices)* | Multi-tenant fleet, routes & reservations platform using **NestJS API Gateway + RabbitMQ microservices** + PostgreSQL + Vue 3; **multi-stage Docker**, **Nginx TLS** reverse proxy, and **GitHub Actions CI/CD** publishing to GHCR with automated VPS deploy. |
-| **Comercial Franco** | Production Client System | Commercial sales, quoting, overdue credit collections, returns & inventory platform (**NestJS, Vue.js, SQL**) hardened with Helmet, strict CORS whitelist, rate limiting, JWT, and automated security checks. |
-| **Multi-Branch POS & Veta Minera** | SaaS Prototypes | Multi-branch POS & mining lot-traceability systems (**Angular 22 / Vue 3 + NestJS + PostgreSQL**) featuring RBAC, least-privilege DB role separation (`db:rol-api`), and CI integration testing. |
+### Engineering Focus & Experience
+- **Modular Backends & Data Modeling:** Designing Clean Architecture services with **NestJS/TypeScript**, REST & GraphQL APIs, **PostgreSQL** multi-schema architectures (`btree_gist`, migrations, least-privilege DB roles), and event-driven **RabbitMQ** microservices.
+- **Application Security:** Implementing **OAuth 2.0 (state + PKCE)**, HttpOnly JWT sessions, atomic verification tokens, API hardening (Helmet, strict CORS, rate limiting), and HMAC webhook verification.
+- **DevOps & CI/CD:** Multi-stage **Docker** builds, Docker Compose, **Nginx TLS** reverse proxies, Linux/VPS deployments, and automated lint/typecheck/integration/release pipelines with **GitHub Actions** and **GitLab CI**.
+- **Modern Frontends & Testing:** Building responsive interfaces in **Angular, Vue.js, Astro, and Tailwind CSS**, backed by unit and E2E suites in **Vitest, Supertest, and Cypress**.
 
 ---
 
@@ -42,6 +38,5 @@ I build maintainable web applications, modular backends, and automated deploymen
 ---
 
 ### Currently Focused On
-- 🎓 Defending my Systems Engineering graduation project (Jan 2027)
 - ☁️ Deepening Infrastructure as Code (**Terraform**) & **AWS** cloud fundamentals
 - 🔐 Strengthening **AppSec / DevSecOps** practices alongside Full Stack & Backend engineering
